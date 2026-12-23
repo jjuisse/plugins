@@ -53,7 +53,7 @@
     "Author": "JAMCADE",
     "Name": "JJ Brawlers",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.18.0",
+    "AssemblyVersion": "0.2.19.0",
     "Description": "Three-on-three practice and Jamcade duels with 24 jobs, party presets, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with the character name and home world can retrieve the shared look and UTC date. Looks expire after 30 days without updates. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/jjuisse/plugins",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1798019639,
+    "LastUpdate": 1798021754,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.18.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.18.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.18.zip",
-    "Changelog": "JJ Brawlers 0.2.18\n\n- Both players and spectators need this update. The team going second starts with 6 Ward per brawler plus 1 Limit. Practice and online previews use the same neutral roll.\n- Larger combat numbers, clearer status labels, shorter character tooltips and a new Choose Brawler heading.\n- Open Rules for a quick guide and job reference. Search shared looks in Settings \u2192 Manage uploads.\n- Cloud looks now use UTC dates and expire after 30 days without updates. Anyone with a name and home world can still look up a shared look and date.\n- Spectating remains on by default for practice and duels. Community stats use the new ruleset. Local history, parties and preferences are preserved."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.19.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.19.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.19.zip",
+    "Changelog": "JJ Brawlers 0.2.19\n\n- The side going second keeps 6 Ward per brawler. Small icons show the opening bonus. Barriers from skills keep their usual effects.\n- Adjusted the end of Limit Breaks across all jobs to prevent the finishing animation, visuals and sound from starting again before the next turn.\n- Return to menu opens the Play tab after a match.\n\nCompatible with 0.2.18. Battle rules, saved parties and preferences are unchanged."
   }
 ]
