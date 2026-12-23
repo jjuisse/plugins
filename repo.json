@@ -53,7 +53,7 @@
     "Author": "JAMCADE",
     "Name": "JJ Brawlers",
     "InternalName": "JJBrawler",
-    "AssemblyVersion": "0.2.19.0",
+    "AssemblyVersion": "0.2.22.0",
     "Description": "Three-on-three practice and Jamcade duels with 24 jobs, party presets, best-of-three series, rematches, results and job win rates. Online games use /random in nearby chat. New defaults enable public spectating with names and looks, nearby challenges, approximate outdoor markers, Lodestone lookups, community job totals and automatic sharing of your combat looks. Anyone with the character name and home world can retrieve the shared look and UTC date. Looks expire after 30 days without updates. Review Settings and Online. Experimental local ghosts and camera.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/jjuisse/plugins",
@@ -69,12 +69,12 @@
     "LoadPriority": 0,
     "Punchline": "Challenge a friend to a three-on-three turn-based duel.",
     "AcceptsFeedback": false,
-    "LastUpdate": 1798021754,
+    "LastUpdate": 1798029803,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.19.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.19.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.19.zip",
-    "Changelog": "JJ Brawlers 0.2.19\n\n- The side going second keeps 6 Ward per brawler. Small icons show the opening bonus. Barriers from skills keep their usual effects.\n- Adjusted the end of Limit Breaks across all jobs to prevent the finishing animation, visuals and sound from starting again before the next turn.\n- Return to menu opens the Play tab after a match.\n\nCompatible with 0.2.18. Battle rules, saved parties and preferences are unchanged."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.22.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.22.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/jjuisse/plugins/main/packages/JJBrawler-0.2.22.zip",
+    "Changelog": "JJ Brawlers 0.2.22 \u00b7 Rules 12\n\nBoth duelists and spectators need this update. Saved teams, presets and lifetime stats carry over.\n\n\u2022 0.2.20 \u00b7 Recover missed turns, keep confirmed results and follow the server countdown. At zero the first ready brawler uses support in online duels. /jjb stop pauses online activity until you resume in Online.\n\u2022 0.2.21 \u00b7 Guard draws one direct hit and keeps its damage reduction. Paid defensive skills retain full Taunt. Try Casual, Normal or Tactician practice and check the new damage and KO previews.\n\u2022 0.2.22 \u00b7 Nearby markers use smaller updates. Either duelist can stop sharing. Public practice uses friends you approve separately in Settings. Choose Private this time for a private series. Stats now separate rulesets and show support, mitigation and timeouts."
   }
 ]
